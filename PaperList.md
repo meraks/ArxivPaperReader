@@ -213,3 +213,4 @@
 | HF: 2610.40945 | On the Origin and Evolution of Training-Inference Mismatch in LLM Reinforcement Learning（训练-推理失配的起源与演化） | Yu Li, Yufa Zhou, Tian Lan（GWU/Duke） | [Papers](Papers/2026/11/2026-11-04-training-inference-mismatch.md) |
 | HF: 2611.08376 | Muir: Linear Attention with Sensitivity-Allocated Gating and Matched-Filter Readout | Tushaar Gangavarapu（University of Texas at Austin & Google）, Gil Tabak, Clemens JS Schaefer（Google） | [Papers](Papers/2026/11/2026-11-09-muir.md) |
 | HF: 2611.08089 | SAE Interprets MoE: Sparse AutoEncoders Reveal That MoE Experts Exhibit Human-Interpretable Fine-Grained Specialization | Anyuan Zhuo, Shaohua Zhang, Yuan Lin, Pinyan Lu（ByteDance Seed / 上海财经大学） | [Papers](Papers/2026/11/2026-11-10-sae-interprets-moe.md) |
+| HF: 2611.15131 | Duo: A Reciprocal World Model for Full-Duplex Interaction | inclusionAI | [Papers](Papers/2026/11/2026-11-13-duo.md) |
