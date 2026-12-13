@@ -36,6 +36,7 @@
 | HF: deepseek-ai/DeepSeek-V4-Pro-DSpark | DSpark: Confidence-Scheduled Speculative Decoding with Semi-Autoregressive Generation | Xin Cheng, Xingkai Yu, Chenze Shao et al. (Peking Univ + DeepSeek-AI) | [DeepReadings](DeepReadings/2026-07-01-dspark.md) |
 | 2607.12463 | Function-Aware Fill-in-the-Middle as Mid-Training for Coding Agent Foundation Models | Yubo Wang, Jiarong Liang, Yuxuan Zhang et al.（University of Waterloo / University of British Columbia / NVIDIA 等） | [DeepReadings](DeepReadings/2026-07-17-function-aware-fim-mid-training.md) |
 | GH: cordiverse/cordis | A Programming Paradigm for Spatiotemporal Composability | Yifan Shi, Wei Zhang, Tianyi Cui (Peking University / DeepSeek-AI) | [DeepReadings](DeepReadings/2026-08-13-cordis-spatiotemporal-composability.md) |
+| GH: MiniMax-AI/MiniMax-M4 | MiniMax-M4: Scaling Model Intelligence Under Compute Constraints | MiniMax Research | [DeepReadings](DeepReadings/2026-12-08-minimax-m4.md) |
 
 ---
 
