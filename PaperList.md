@@ -225,3 +225,4 @@
 |------|------|----------|----------|
 | HF: 2612.16310 | Into the Continuum: Efficient Semi-Continuous Diffusion LLMs | Xinyang Zhou, Zigeng Chen, Qi Li, Xinchao Wang（National University of Singapore） | [Papers](Papers/2026/12/2026-12-13-sc-dllm.md) |
 | 2612.29160 | ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices | Zhixuan Liu, Ziyue Xu, Yixing Zhang, Zhuoyu Wu et al.（北京大学 DAGroup / UCSB / Monash University） | [Papers](Papers/2026/12/2026-12-22-espa.md) |
+| 2612.37744 | Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE | Chongjun Tu, Wei Cheng, Peng Ye et al.（复旦大学 / StepFun / CUHK） | [Papers](Papers/2026/12/2026-12-25-nested-moe.md) |
