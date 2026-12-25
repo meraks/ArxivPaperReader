@@ -223,3 +223,4 @@
 | 编号 | 标题 | 主要作者 | 仓库链接 |
 |------|------|----------|----------|
 | HF: 2612.16310 | Into the Continuum: Efficient Semi-Continuous Diffusion LLMs | Xinyang Zhou, Zigeng Chen, Qi Li, Xinchao Wang（National University of Singapore） | [Papers](Papers/2026/12/2026-12-13-sc-dllm.md) |
+| 2612.29160 | ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices | Zhixuan Liu, Ziyue Xu, Yixing Zhang, Zhuoyu Wu et al.（北京大学 DAGroup / UCSB / Monash University） | [Papers](Papers/2026/12/2026-12-22-espa.md) |
