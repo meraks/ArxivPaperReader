@@ -215,6 +215,7 @@
 | HF: 2611.08376 | Muir: Linear Attention with Sensitivity-Allocated Gating and Matched-Filter Readout | Tushaar Gangavarapu（University of Texas at Austin & Google）, Gil Tabak, Clemens JS Schaefer（Google） | [Papers](Papers/2026/11/2026-11-09-muir.md) |
 | HF: 2611.08089 | SAE Interprets MoE: Sparse AutoEncoders Reveal That MoE Experts Exhibit Human-Interpretable Fine-Grained Specialization | Anyuan Zhuo, Shaohua Zhang, Yuan Lin, Pinyan Lu（ByteDance Seed / 上海财经大学） | [Papers](Papers/2026/11/2026-11-10-sae-interprets-moe.md) |
 | HF: 2611.15131 | Duo: A Reciprocal World Model for Full-Duplex Interaction | inclusionAI | [Papers](Papers/2026/11/2026-11-13-duo.md) |
+| 2611.07226 | Loopback Transformer: Towards a Unified View of Residual Looped Transformers | Xuan Ouyang*, Zefan Cai*, Chenlong Zhang, Cheng Luo, Ke Wan, Junjie Hu（University of Wisconsin–Madison / UC Santa Barbara / Caltech / Microsoft） | [Papers](Papers/2026/11/2026-11-16-loopback-transformer.md) |
 
 ---
 
@@ -223,3 +224,4 @@
 | 编号 | 标题 | 主要作者 | 仓库链接 |
 |------|------|----------|----------|
 | HF: 2612.16310 | Into the Continuum: Efficient Semi-Continuous Diffusion LLMs | Xinyang Zhou, Zigeng Chen, Qi Li, Xinchao Wang（National University of Singapore） | [Papers](Papers/2026/12/2026-12-13-sc-dllm.md) |
+| 2612.29160 | ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices | Zhixuan Liu, Ziyue Xu, Yixing Zhang, Zhuoyu Wu et al.（北京大学 DAGroup / UCSB / Monash University） | [Papers](Papers/2026/12/2026-12-22-espa.md) |
