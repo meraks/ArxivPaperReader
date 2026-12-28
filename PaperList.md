@@ -216,6 +216,7 @@
 | HF: 2611.08089 | SAE Interprets MoE: Sparse AutoEncoders Reveal That MoE Experts Exhibit Human-Interpretable Fine-Grained Specialization | Anyuan Zhuo, Shaohua Zhang, Yuan Lin, Pinyan Lu（ByteDance Seed / 上海财经大学） | [Papers](Papers/2026/11/2026-11-10-sae-interprets-moe.md) |
 | HF: 2611.15131 | Duo: A Reciprocal World Model for Full-Duplex Interaction | inclusionAI | [Papers](Papers/2026/11/2026-11-13-duo.md) |
 | 2611.07226 | Loopback Transformer: Towards a Unified View of Residual Looped Transformers | Xuan Ouyang*, Zefan Cai*, Chenlong Zhang, Cheng Luo, Ke Wan, Junjie Hu（University of Wisconsin–Madison / UC Santa Barbara / Caltech / Microsoft） | [Papers](Papers/2026/11/2026-11-16-loopback-transformer.md) |
+| 2611.24576 | Late Entry in Looped Language Models | Ziqi Jin, Jiaxi Li, Weiwen Xu†, Aixin Sun†（Nanyang Technological University / SUTD / The Chinese University of Hong Kong） | [Papers](Papers/2026/11/2026-11-19-late-entry-looped.md) |
 
 ---
 
