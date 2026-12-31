@@ -218,6 +218,7 @@
 | 2611.07226 | Loopback Transformer: Towards a Unified View of Residual Looped Transformers | Xuan Ouyang*, Zefan Cai*, Chenlong Zhang, Cheng Luo, Ke Wan, Junjie Hu（University of Wisconsin–Madison / UC Santa Barbara / Caltech / Microsoft） | [Papers](Papers/2026/11/2026-11-16-loopback-transformer.md) |
 | 2611.24576 | Late Entry in Looped Language Models | Ziqi Jin, Jiaxi Li, Weiwen Xu†, Aixin Sun†（Nanyang Technological University / SUTD / The Chinese University of Hong Kong） | [Papers](Papers/2026/11/2026-11-19-late-entry-looped.md) |
 | 2611.26268 | Accelerating Mixture of Block Attention via Dynamic Routing, KV-Centric Execution and Runtime Pipelining | Yingqi Shi, Junru Lu, Yun Liu, Di Yin, Xing Sun（Tencent Youtu Lab） | [Papers](Papers/2026/11/2026-11-22-lightningmoba.md) |
+| 2611.27193 | cmHC: Balancing Stream Mixing in Hyper-Connections via Geometric Contraction | Haowei He*, Ziwen Zhao*, Chenshuo Pan*, Gang Lin†, …, Shuangyong Song✉, Yongxiang Li✉（Xingchen AGI Lab, China Telecom / HKUST-GZ / 哈工大(深圳) / 华为） | [Papers](Papers/2026/11/2026-11-25-cmhc.md) |
 
 ---
 
